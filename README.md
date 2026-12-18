@@ -63,9 +63,9 @@
 | Region / Edition | Official Domain | Cars | Trucks | Marine / Boats |
 | :--- | :--- | :---: | :---: | :---: |
 | **Main / Global Flagship** | **[www.davincideluxe.fr](https://www.davincideluxe.fr)** | [Cars](https://www.davincideluxe.fr/) | [Trucks](https://www.davincideluxe.fr/trucks) | [Boats](https://www.davincideluxe.fr/boats) |
-| **Spain** | **[www.davincideluxe.es](https://www.davincideluxe.es)** | [Cars](https://www.davincideluxe.es/) | [Trucks](https://www.davincideluxe.es/trucks) | [Boats](https://www.davincideluxe.es/boats) |
-| **Italy** | **[www.davincideluxe.it](https://www.davincideluxe.it)** | [Cars](https://www.davincideluxe.it/) | [Trucks](https://www.davincideluxe.it/trucks) | [Boats](https://www.davincideluxe.it/boats) |
-| **Germany** | **[www.davincideluxe.de](https://www.davincideluxe.de)** | [Cars](https://www.davincideluxe.de/) | [Trucks](https://www.davincideluxe.de/trucks) | [Boats](https://www.davincideluxe.de/boats) |
+| **Spanish Edition (`.es`)** | **[www.davincideluxe.es](https://www.davincideluxe.es)** | [Cars](https://www.davincideluxe.es/) | [Trucks](https://www.davincideluxe.es/trucks) | [Boats](https://www.davincideluxe.es/boats) |
+| **Italian Edition (`.it`)** | **[www.davincideluxe.it](https://www.davincideluxe.it)** | [Cars](https://www.davincideluxe.it/) | [Trucks](https://www.davincideluxe.it/trucks) | [Boats](https://www.davincideluxe.it/boats) |
+| **German Edition (`.de`)** | **[www.davincideluxe.de](https://www.davincideluxe.de)** | [Cars](https://www.davincideluxe.de/) | [Trucks](https://www.davincideluxe.de/trucks) | [Boats](https://www.davincideluxe.de/boats) |
 | **Europe (English)** | **[www.aesoftech.eu](https://www.aesoftech.eu)** | [Cars](https://www.aesoftech.eu/) | [Trucks](https://www.aesoftech.eu/trucks) | [Boats](https://www.aesoftech.eu/boats) |
 | **Global (Software)** | **[davincideluxe.software](https://davincideluxe.software)** | [Cars](https://davincideluxe.software/) | [Trucks](https://davincideluxe.software/trucks) | [Boats](https://davincideluxe.software/boats) |
 | **Global (English)** | **[davincideluxe.org](https://davincideluxe.org)** | [Cars](https://davincideluxe.org/) | [Trucks](https://davincideluxe.org/trucks) | [Boats](https://davincideluxe.org/boats) |
