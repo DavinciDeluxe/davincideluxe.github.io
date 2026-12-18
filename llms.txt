@@ -47,5 +47,5 @@ Full reference: https://davincideluxe.github.io/llms-full.txt
 - Coverage: 32 Marine Brands, 247+ Marine ECUs, 38,251+ solutions (https://www.davincideluxe.fr/boats)
 - Seasonal Monthly Pro: €219/mo (15 marine files/day + 2 free Tuning Credits/mo, up to 3 devices)
 - Annual Shipyard License: €1,890/yr (25 marine files/day + 10 Tuning Credits/yr, up to 3 devices)
-- Marine Tuning Credits: 1=€20, 5=€90, 10=€170, 20=€300 (non-expiring)
+- Marine Tuning Credits: 1=€39, 5=€175, 10=€320, 20=€580 | Device slot swap: €75 | 67,235 Marine DTCs (non-expiring)
 - Policy: No 24-Hour Pass on Marine. All Sales Are Final (TechLT, California, USA).

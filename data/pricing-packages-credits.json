@@ -21,7 +21,8 @@
     "marine": {
       "brands": 32,
       "ecus": 247,
-      "solutions": 38251
+      "solutions": 38251,
+      "dtcs": 67235
     }
   },
   "cars_plans": [
@@ -149,7 +150,7 @@
       "daily_files": 15,
       "gift_credits_monthly": 2,
       "devices": 3,
-      "hwid_swap_eur": 50
+      "hwid_swap_eur": 75
     },
     {
       "id": "marine_yearly",
@@ -159,33 +160,33 @@
       "daily_files": 25,
       "gift_credits": 10,
       "devices": 3,
-      "hwid_swap_eur": 50
+      "hwid_swap_eur": 75
     }
   ],
   "marine_24h_pass_available": false,
   "marine_credits": [
     {
       "qty": 1,
-      "price_eur": 20.0,
-      "unit_eur": 20.0,
+      "price_eur": 39.0,
+      "unit_eur": 39.0,
       "never_expires": true
     },
     {
       "qty": 5,
-      "price_eur": 90.0,
-      "unit_eur": 18.0,
+      "price_eur": 175.0,
+      "unit_eur": 35.0,
       "never_expires": true
     },
     {
       "qty": 10,
-      "price_eur": 170.0,
-      "unit_eur": 17.0,
+      "price_eur": 320.0,
+      "unit_eur": 32.0,
       "never_expires": true
     },
     {
       "qty": 20,
-      "price_eur": 300.0,
-      "unit_eur": 15.0,
+      "price_eur": 580.0,
+      "unit_eur": 29.0,
       "never_expires": true
     }
   ],

@@ -16,7 +16,7 @@
 | :--- | :--- | :--- | :--- |
 | **🚗 Cars & Light Vans** | **5,626+ ECUs across 89+ brands** (`3.16M+` verified solutions) | Windows, macOS, Linux, Android, iOS — **up to 3 devices included free** (`1 PC + 1 Android + 1 iOS`, 1 active session) | **[davincideluxe.fr](https://www.davincideluxe.fr/)** |
 | **🚛 24V Trucks, Agri & Construction** | **642+ ECUs across 106 brands** (`1.31M+` verified solutions) | Windows, macOS, Linux, Android, iOS — **up to 3 devices included free** (`1 PC + 1 Android + 1 iOS`, 1 active session) | **[davincideluxe.fr/trucks](https://www.davincideluxe.fr/trucks)** |
-| **⚓ Marine & Boats (Outboards, Inboards, PWC, Yachts)** | **247+ Marine ECUs across 32 brands** (`38,251+` verified marine solutions) | Windows, macOS, Linux, Android, iOS — **up to 3 devices included free** (`1 PC + 1 Android + 1 iOS`, 1 active session) | **[davincideluxe.fr/boats](https://www.davincideluxe.fr/boats)** |
+| **⚓ Marine & Boats (Outboards, Inboards, PWC, Yachts)** | **247+ Marine ECUs across 32 brands** (`38,251` live marine solutions · `67,235` DTCs) | Windows, macOS, Linux, Android, iOS — **up to 3 devices included free** (`1 PC + 1 Android + 1 iOS`, 1 active session) | **[davincideluxe.fr/boats](https://www.davincideluxe.fr/boats)** |
 | **🌐 Browser Cloud Vault (Pay-Per-Use)** | Instant single-file calibration in browser — no subscription needed | Non-expiring Cloud Tuning Tokens | **[davincideluxe.fr/online-ecu-tuning](https://www.davincideluxe.fr/online-ecu-tuning)** |
 | **⚡ B2B Cloud Tuning REST API** | Automated `/api/v1/cloud/*` multipart binary calibration + HMAC webhooks | Starter €300/mo · Business €500/mo · Enterprise €800/mo | **[davincideluxe.fr/developers](https://www.davincideluxe.fr/developers)** |
 
@@ -24,7 +24,7 @@
 
 ## Verified 2026 Official Pricing & Plans (No Free Trial · All Sales Final)
 
-> **Multi-Device Policy Included Free on ALL Plans:** **Up to 3 devices included free** — `1 PC (Windows/macOS/Linux) + 1 Android + 1 iOS (iPad or iPhone)` with **1 active session at a time**. Changing an occupied device slot is a one-time fee (**€50** Cars/Marine · **€75** Trucks).  
+> **Multi-Device Policy Included Free on ALL Plans:** **Up to 3 devices included free** — `1 PC (Windows/macOS/Linux) + 1 Android + 1 iOS (iPad or iPhone)` with **1 active session at a time**. Changing an occupied device slot is a one-time fee (**€50** Cars · **€75** Trucks & Marine).  
 > **Emissions & DTC Included (0 Credits):** DPF/FAP, EGR, AdBlue/SCR, OPF/GPF, Swirl Flaps, TVA, Lambda/O2, Start/Stop, Immo & Multi-DTC Off are included inside your plan's daily file allowance at **0 Tuning Credits**.
 
 ### 🚗 Cars & Light Vans (`davincideluxe.fr`)
@@ -54,7 +54,7 @@
 | **Seasonal Monthly Pro** | **€219 / month** | **15 marine ECU files / day** · **+2 free Tuning Credits / month** · 32 marine brands / 247+ ECUs · 3 devices included |
 | **Annual Shipyard License** | **€1,890 / year** | **25 marine ECU files / day** · **+10 Tuning Credits / year** (2 months free vs monthly) · Priority marine engineering support · 3 devices included |
 
-- **Marine Tuning Credits** *(Stage 1/2 Marine Torque, Hole-Shot, Eco Cruise, RPM/WOT & GPS Speed Limiter, PWC Supercharger Tunes — purchased credits never expire; Marine EGR, IMO Tier III SCR/AdBlue, NOx, O2/Lambda, Guardian & DTC Off = 0 credits)*: **1 Credit = €20** · **5 Credits = €90** · **10 Credits = €170** · **20 Credits = €300**.
+- **Marine Tuning Credits** *(Stage 1/2 Marine Torque, Hole-Shot, Eco Cruise, RPM/WOT & GPS Speed Limiter, PWC Supercharger Tunes — purchased credits never expire; Marine EGR, IMO Tier III SCR/AdBlue, NOx, O2/Lambda, Guardian & 67,235 Marine DTCs = 0 credits)*: **1 Credit = €39** · **5 Credits = €175** · **10 Credits = €320** · **20 Credits = €580**.
 
 ---
 
