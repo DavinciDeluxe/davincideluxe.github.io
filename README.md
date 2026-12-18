@@ -1,73 +1,85 @@
-# DaVinci Deluxe Cloud Edition (v1.0.44) — Cars · Trucks · Boats (Marine) · Cloud Tuning
+# DaVinci Deluxe Cloud Edition (v1.0.46) — Cars · 24V Trucks · Marine & Boats · Cloud Tuning
 
-### 🚀 Professional Automated ECU & TCU Remapping Software Across 8 Official International Portals
+[![Official Flagship](https://img.shields.io/badge/Official_Portal-davincideluxe.fr-e11d48?style=for-the-badge)](https://www.davincideluxe.fr)
+[![Version](https://img.shields.io/badge/Cloud_Edition-v1.0.46-0f172a?style=for-the-badge)](https://www.davincideluxe.fr)
+[![Cars ECUs](https://img.shields.io/badge/Cars_%26_Vans-5%2C626%2B_ECUs-dc2626?style=for-the-badge)](https://www.davincideluxe.fr/)
+[![Trucks 24V](https://img.shields.io/badge/24V_Trucks_%26_Agri-642%2B_ECUs_(106_Brands)-ea580c?style=for-the-badge)](https://www.davincideluxe.fr/trucks)
+[![Marine Boats](https://img.shields.io/badge/Marine_%26_Boats-247%2B_ECUs_(32_Brands)-0ea5e9?style=for-the-badge)](https://www.davincideluxe.fr/boats)
 
-[![Flagship .fr](https://img.shields.io/badge/Flagship-davincideluxe.fr-14ea63?style=for-the-badge)](https://www.davincideluxe.fr)
-[![Portal .org](https://img.shields.io/badge/.ORG-davincideluxe.org-00c8ff?style=for-the-badge)](https://www.davincideluxe.org)
-[![Web App .app](https://img.shields.io/badge/.APP-davincideluxe.app-ff007f?style=for-the-badge)](https://www.davincideluxe.app)
-[![Software .software](https://img.shields.io/badge/.SOFTWARE-davincideluxe.software-8b5cf6?style=for-the-badge)](https://www.davincideluxe.software)
-[![Trucks](https://img.shields.io/badge/Trucks_24V-452%2B_ECUs-ff8c00?style=for-the-badge)](https://www.davincideluxe.fr/trucks)
-[![Boats Marine](https://img.shields.io/badge/Boats_%26_Marine-30%2B_Brands-0ea5e9?style=for-the-badge)](https://www.davincideluxe.fr/boats)
-
-[![DaVinci Deluxe Cloud Edition](https://www.davincideluxe.fr/cloud1040/cloud-1040-01.jpg)](https://www.davincideluxe.fr)
-
-**DaVinci Deluxe Cloud Edition (v1.0.44)** is a unified, cloud-powered **ECU & TCU remapping, emissions calibration, and Stage 1/2 performance platform** for **Passenger Cars & Vans, 24V Heavy-Duty Trucks & Agricultural Machinery, and Marine Outboards, Inboards, Jet Skis & Superyachts**. Native on **Windows 10/11, macOS, Linux, Android, iPad, iPhone, and Web Browser**.
+**DaVinci Deluxe Cloud Edition (v1.0.46)** (operated by **TechLT**, California, USA) is a unified cloud-powered **ECU & TCU remapping, emissions calibration, DTC removal, and Stage 1–3 performance platform** for **Passenger Cars & Light Vans**, **24V Heavy-Duty Trucks, Buses, Agriculture & Construction**, and **Marine Boats, Outboards, Inboards, Jet Skis (PWC) & Yachts** — running natively on **Windows, macOS (Apple Silicon & Intel), Linux, Android, and iOS (iPad & iPhone)**.
 
 ---
 
-## ⚡ Complete Ecosystem (v1.0.44)
+## Live Production Ecosystem (v1.0.46)
 
-| Division / Engine | Coverage & Capabilities | Official Entry Point |
+| Edition | Live Coverage | Platforms & Devices | Official Portal |
+| :--- | :--- | :--- | :--- |
+| **🚗 Cars & Light Vans** | **5,626+ ECUs across 89+ brands** (`3.16M+` verified solutions) | Windows, macOS, Linux, Android, iOS — **up to 3 devices included free** (`1 PC + 1 Android + 1 iOS`, 1 active session) | **[davincideluxe.fr](https://www.davincideluxe.fr/)** |
+| **🚛 24V Trucks, Agri & Construction** | **642+ ECUs across 106 brands** (`1.31M+` verified solutions) | Windows, macOS, Linux, Android, iOS — **up to 3 devices included free** (`1 PC + 1 Android + 1 iOS`, 1 active session) | **[davincideluxe.fr/trucks](https://www.davincideluxe.fr/trucks)** |
+| **⚓ Marine & Boats (Outboards, Inboards, PWC, Yachts)** | **247+ Marine ECUs across 32 brands** (`38,251+` verified marine solutions) | Windows, macOS, Linux, Android, iOS — **up to 3 devices included free** (`1 PC + 1 Android + 1 iOS`, 1 active session) | **[davincideluxe.fr/boats](https://www.davincideluxe.fr/boats)** |
+| **🌐 Browser Cloud Vault (Pay-Per-Use)** | Instant single-file calibration in browser — no subscription needed | Non-expiring Cloud Tuning Tokens | **[davincideluxe.fr/online-ecu-tuning](https://www.davincideluxe.fr/online-ecu-tuning)** |
+| **⚡ B2B Cloud Tuning REST API** | Automated `/api/v1/cloud/*` multipart binary calibration + HMAC webhooks | Starter €300/mo · Business €500/mo · Enterprise €800/mo | **[davincideluxe.fr/developers](https://www.davincideluxe.fr/developers)** |
+
+---
+
+## Verified 2026 Official Pricing & Plans (No Free Trial · All Sales Final)
+
+> **Multi-Device Policy Included Free on ALL Plans:** **Up to 3 devices included free** — `1 PC (Windows/macOS/Linux) + 1 Android + 1 iOS (iPad or iPhone)` with **1 active session at a time**. Changing an occupied device slot is a one-time fee (**€50** Cars/Marine · **€75** Trucks).  
+> **Emissions & DTC Included (0 Credits):** DPF/FAP, EGR, AdBlue/SCR, OPF/GPF, Swirl Flaps, TVA, Lambda/O2, Start/Stop, Immo & Multi-DTC Off are included inside your plan's daily file allowance at **0 Tuning Credits**.
+
+### 🚗 Cars & Light Vans (`davincideluxe.fr`)
+| Plan | Price | Daily Allowance & Included Credits |
 | :--- | :--- | :--- |
-| **🚗 DaVinci Deluxe Cloud Edition (Cars & Vans)** | **4,962+ ECUs / 82 Brands** (~1999–2026): Bosch EDC15/16/17, MD1/MG1, ME7/ME9/MED9/MED17/MEVD17, Continental SIMOS/PCR2.1/SID/SIM2K, Delphi DCM, Marelli, Hitachi, Denso. | **[davincideluxe.fr](https://www.davincideluxe.fr)** |
-| **🚛 DaVinci Deluxe Cloud Edition Trucks** | **452+ ECUs / 82 Brands (Now Live!)**: 24V Heavy-Duty Trucks, Buses, Tractors, Forestry & Construction (Mercedes Trucks, Volvo, Scania, MAN, DAF, Iveco, Renault, John Deere, Case IH, New Holland, Claas, CAT, JCB). | **[davincideluxe.fr/trucks](https://www.davincideluxe.fr/trucks)** |
-| **🚤 DaVinci Deluxe Cloud Edition Boats** | **30+ Marine Propulsion Brands (Outboard · Inboard · Jet Ski / PWC · Yacht)**: Volvo Penta D3–D13, Mercury Verado/ProXS, Yamaha Marine & WaveRunner, Sea-Doo Rotax, Yanmar, Suzuki, Honda, Cummins Marine, CAT Marine, MTU, MAN Marine, Kawasaki. | **[davincideluxe.fr/boats](https://www.davincideluxe.fr/boats)** |
-| **☁️ Online Cloud Tuning (Pay-Per-Use)** | **No Subscription Needed — Tokens Never Expire.** Upload your 100% virgin binary in any browser and download the checksum-corrected solution in minutes. | **[davincideluxe.fr/online-ecu-tuning](https://www.davincideluxe.fr/online-ecu-tuning)** |
-| **🛒 Official Digital Shop (300 Packs)** | Instant HTTPS download of **300 verified OLS/DAMOS/A2L Super Packs, Virgin ORI Databases, Bench/Boot Pinouts & Immo Tools**. | **[davincideluxe.fr/shop](https://www.davincideluxe.fr/shop)** |
-| **🧮 Online Engineering Tools** | **[Checksum Tool](https://www.davincideluxe.fr/checksum-tool)** · **[DTC Code Dictionary](https://www.davincideluxe.fr/dtc)** · **[ECU Identifier](https://www.davincideluxe.fr/ecu-identifier)** · **[WinOLS Custom Engineering](https://www.davincideluxe.fr/advanced-tuning-winols)** | **[davincideluxe.fr/open-source](https://www.davincideluxe.fr/open-source)** |
-| **🛟 24h/7 Live Support (365 Days/Year)** | **24 hours/day, 7 days/week, holidays included** — send photos, videos, audio notes, or diagnostic logs in **any language** for step-by-step help. | **[davincideluxe.fr/contact](https://www.davincideluxe.fr/contact)** |
+| **24-Hour Pass** *(No subscription)* | **€49.99** one-time | **Unlimited daily files** while active · 24h active work clock (pauses when app is closed, valid up to 30 days) · 3 devices included |
+| **Monthly Unlimited** | **€100.99 / month** | **15 files / day** · **+2 free Tuning Credits / month** · No hourly limits · 3 devices included |
+| **Yearly** | **€1,009 / year** | **25 files / day** · **+10 free Tuning Credits** · VIP 24/7 engineering support · 3 devices included |
+
+- **Cars Tuning Credits** *(Stage 1/2/3, Pops & Bangs, HardCut, Anti-Lag, E85, VMAX — purchased credits never expire)*: **1 Credit = €20** · **5 Credits = €90** (€18/cr) · **10 Credits = €170** (€17/cr) · **20 Credits = €300** (€15/cr).
+- **Browser Cloud Vault (Pay-Per-Use Tokens):** DPF/EGR/DTC Off = **9 tokens (€10)** · Stage 1 = **45 tokens (€50)** · Stage 2 = **72 tokens** · Combo Power+Delete = **58 tokens (€65)** · Bundles: **550 Tokens = €500** · **1,200 Tokens = €1,000**.
+
+### 🚛 24V Trucks, Buses, Agriculture & Construction (`davincideluxe.fr/trucks`)
+| Plan | Price | Daily Allowance & Included Credits |
+| :--- | :--- | :--- |
+| **24-Hour Pass** *(No subscription)* | **€99** one-time | **Unlimited daily files** while active · 24h active work clock (valid up to 30 days) · 3 devices included |
+| **Monthly** | **€219 / month** | **15 files / day** · **+2 gift Tuning Credits / month** · Priority 24V support · 3 devices included |
+| **Yearly** | **€1,890 / year** | **25 files / day** · **+10 Tuning Credits included** (2 months free vs monthly) · 3 devices included |
+
+- **Trucks Tuning Credits** *(never expire)*: **1 Credit = €39** · **5 Credits = €175** · **10 Credits = €320** · **20 Credits = €580**.
+
+### ⚓ Marine & Boats — Outboards, Inboards, Jet Skis (PWC) & Yachts (`davincideluxe.fr/boats`)
+> **Marine Licensing Policy:** Available strictly as **Monthly**, **Yearly**, and **Tuning Credits** (no 24-hour pass for Marine).
+
+| Plan | Price | Daily Allowance & Included Credits |
+| :--- | :--- | :--- |
+| **Seasonal Monthly Pro** | **€219 / month** | **15 marine ECU files / day** · **+2 free Tuning Credits / month** · 32 marine brands / 247+ ECUs · 3 devices included |
+| **Annual Shipyard License** | **€1,890 / year** | **25 marine ECU files / day** · **+10 Tuning Credits / year** (2 months free vs monthly) · Priority marine engineering support · 3 devices included |
+
+- **Marine Tuning Credits** *(Stage 1/2 Marine Torque, Hole-Shot, Eco Cruise, RPM/WOT & GPS Speed Limiter, PWC Supercharger Tunes — purchased credits never expire; Marine EGR, IMO Tier III SCR/AdBlue, NOx, O2/Lambda, Guardian & DTC Off = 0 credits)*: **1 Credit = €20** · **5 Credits = €90** · **10 Credits = €170** · **20 Credits = €300**.
 
 ---
 
-## 📂 Featured GitHub Repositories (@DavinciDeluxe)
+## Official Verified Domains (Anti-Counterfeit Verification)
 
-- 🌐 **[Official GitHub Pages Multilingual Portal (`davincideluxe.github.io`)](https://davincideluxe.github.io)** — EN · ES · FR · DE · IT
-- 🚤 **[`davinci-boats-marine-ecu-tuning`](https://github.com/DavinciDeluxe/davinci-boats-marine-ecu-tuning)** — Marine Outboard, Inboard, Jet Ski & Yacht ECU Tuning (30+ Brands)
-- 🚛 **[`davinci-trucks-ecu-tuning`](https://github.com/DavinciDeluxe/davinci-trucks-ecu-tuning)** — 24V Heavy-Duty Trucks, Agriculture & Construction (452+ ECUs)
-- 🚗 **[`ecu-tuning-software`](https://github.com/DavinciDeluxe/ecu-tuning-software)** — Passenger Cars & Vans 20 ECU Families Hub (4962+ ECUs)
-- 🌍 **[`official-davinci-deluxe-domains`](https://github.com/DavinciDeluxe/official-davinci-deluxe-domains)** — Official `.fr`, `.org`, `.app`, `.software`, `.es`, `.de`, `.it` & `.eu` Brand Verification
-- 💨 **[`dpf-off-software`](https://github.com/DavinciDeluxe/dpf-off-software)** · **[`egr-off-software`](https://github.com/DavinciDeluxe/egr-off-software)** · **[`adblue-scr-off-software`](https://github.com/DavinciDeluxe/adblue-scr-off-software)**
-- 🔍 **[`dtc-off-fault-code-remover`](https://github.com/DavinciDeluxe/dtc-off-fault-code-remover)** · **[`ecu-checksum-correction-tool`](https://github.com/DavinciDeluxe/ecu-checksum-correction-tool)** · **[`stage1-stage2-remapping-software`](https://github.com/DavinciDeluxe/stage1-stage2-remapping-software)**
-- 🏎️ **[`car-brand-ecu-tuning-directory`](https://github.com/DavinciDeluxe/car-brand-ecu-tuning-directory)** (243 Brand Pages) · **[`truck-brand-ecu-tuning-directory`](https://github.com/DavinciDeluxe/truck-brand-ecu-tuning-directory)** (72 Truck Pages)
-- 🛒 **[`ecu-damos-ori-shop-catalog`](https://github.com/DavinciDeluxe/ecu-damos-ori-shop-catalog)** (300 Packs) · **[`cloud-tuning-api`](https://github.com/DavinciDeluxe/cloud-tuning-api)** · **[`supported-ecu-list`](https://github.com/DavinciDeluxe/supported-ecu-list)**
-
+| Region / Edition | Official Domain | Cars | Trucks | Marine / Boats |
+| :--- | :--- | :---: | :---: | :---: |
+| **Main / Global Flagship** | **[www.davincideluxe.fr](https://www.davincideluxe.fr)** | [Cars](https://www.davincideluxe.fr/) | [Trucks](https://www.davincideluxe.fr/trucks) | [Boats](https://www.davincideluxe.fr/boats) |
+| **Spain** | **[www.davincideluxe.es](https://www.davincideluxe.es)** | [Cars](https://www.davincideluxe.es/) | [Trucks](https://www.davincideluxe.es/trucks) | [Boats](https://www.davincideluxe.es/boats) |
+| **Italy** | **[www.davincideluxe.it](https://www.davincideluxe.it)** | [Cars](https://www.davincideluxe.it/) | [Trucks](https://www.davincideluxe.it/trucks) | [Boats](https://www.davincideluxe.it/boats) |
+| **Germany** | **[www.davincideluxe.de](https://www.davincideluxe.de)** | [Cars](https://www.davincideluxe.de/) | [Trucks](https://www.davincideluxe.de/trucks) | [Boats](https://www.davincideluxe.de/boats) |
+| **Europe (English)** | **[www.aesoftech.eu](https://www.aesoftech.eu)** | [Cars](https://www.aesoftech.eu/) | [Trucks](https://www.aesoftech.eu/trucks) | [Boats](https://www.aesoftech.eu/boats) |
+| **Global (Software)** | **[davincideluxe.software](https://davincideluxe.software)** | [Cars](https://davincideluxe.software/) | [Trucks](https://davincideluxe.software/trucks) | [Boats](https://davincideluxe.software/boats) |
+| **Global (English)** | **[davincideluxe.org](https://davincideluxe.org)** | [Cars](https://davincideluxe.org/) | [Trucks](https://davincideluxe.org/trucks) | [Boats](https://davincideluxe.org/boats) |
+| **Global (App)** | **[davincideluxe.app](https://davincideluxe.app)** | [Cars](https://davincideluxe.app/) | [Trucks](https://davincideluxe.app/trucks) | [Boats](https://davincideluxe.app/boats) |
+| **DaVinci Ghost (Official)** | **[www.davinci-ghost.com](https://www.davinci-ghost.com)** | — | — | — |
 
 ---
 
-### ⚠️ 100% Virgin Original ECU File Policy & 24h/7 Engineering Support (365 Days/Year)
+## Core Engineering Policies & Support
 
-- **Virgin Original Reads Only:** Always upload **100% original, unmodified ECU files** read directly from the vehicle, truck, tractor, or marine engine. Previously modified files cause bad map detection and errors — **DaVinci Deluxe Cloud Edition** strictly recommends working exclusively on virgin original reads (continuing with an already-modified file is strictly at the user's own responsibility).
-- **24h/7 Live Support (365 Days/Year, Holidays Included):** Send photos, videos, audio notes, diagnostic screenshots, or ECU files in **any language** — our engineers guide you step-by-step until you and your customer are 100% satisfied.
+- **100% Virgin Original Full Reads Only:** Always back up and upload unmodified stock OEM `.bin` files read via OBD/Bench/Boot.
+- **24/7 Live Engineering Support (365 Days/Year):** Custom calibration & new SW coverage requests delivered in **10 to 40 minutes** for active licensees.
+- **All Sales Are Final:** Instant digital delivery software operated by **TechLT** (California, USA). See official [Terms](https://www.davincideluxe.fr/terms), [Refund Policy](https://www.davincideluxe.fr/refund), [ECU Policy](https://www.davincideluxe.fr/ecu-policy.html), and [ECU Risk Notice](https://www.davincideluxe.fr/ecu-brick-risk.html).
+- **Important Notice:** **DaVinci Deluxe Cloud Edition** is an independent platform operated by **TechLT** (Stripe card payments only; we do not accept PayPal and have zero affiliation with any unrelated third-party software).
 
-### 🌍 Official DaVinci Deluxe Cloud Edition International Portals
-
-| Region / Edition | Official Domain | Cars | Trucks | Boats (Marine) | Digital Shop |
-| :--- | :--- | :---: | :---: | :---: | :---: |
-| 🌐 **Global Flagship & Français** | **[www.davincideluxe.fr](https://www.davincideluxe.fr)** | [Cars](https://www.davincideluxe.fr/) | [Trucks](https://www.davincideluxe.fr/trucks) | [Boats](https://www.davincideluxe.fr/boats) | [Shop](https://www.davincideluxe.fr/shop) |
-| 🌍 **International & UK (`.org`)** | **[www.davincideluxe.org](https://www.davincideluxe.org)** | [Cars](https://www.davincideluxe.org/) | [Trucks](https://www.davincideluxe.org/trucks) | [Boats](https://www.davincideluxe.org/boats) | [Shop](https://www.davincideluxe.org/shop) |
-| 📱 **Global Cloud Web App (`.app`)** | **[www.davincideluxe.app](https://www.davincideluxe.app)** | [Cars](https://www.davincideluxe.app/) | [Trucks](https://www.davincideluxe.app/trucks) | [Boats](https://www.davincideluxe.app/boats) | [Shop](https://www.davincideluxe.app/shop) |
-| 💻 **Global Software Hub (`.software`)** | **[www.davincideluxe.software](https://www.davincideluxe.software)** | [Cars](https://www.davincideluxe.software/) | [Trucks](https://www.davincideluxe.software/trucks) | [Boats](https://www.davincideluxe.software/boats) | [Shop](https://www.davincideluxe.software/shop) |
-| 🇪🇸 **Edición Oficial Español (`.es`)** | **[www.davincideluxe.es](https://www.davincideluxe.es)** | [Coches](https://www.davincideluxe.es/) | [Camiones](https://www.davincideluxe.es/trucks) | [Barcos](https://www.davincideluxe.es/boats) | [Tienda](https://www.davincideluxe.es/shop) |
-| 🇩🇪 **Offizielle Deutsche Edition (`.de`)** | **[www.davincideluxe.de](https://www.davincideluxe.de)** | [PKW](https://www.davincideluxe.de/) | [LKW](https://www.davincideluxe.de/trucks) | [Boote](https://www.davincideluxe.de/boats) | [Shop](https://www.davincideluxe.de/shop) |
-| 🇮🇹 **Edizione Ufficiale Italiana (`.it`)** | **[www.davincideluxe.it](https://www.davincideluxe.it)** | [Auto](https://www.davincideluxe.it/) | [Camion](https://www.davincideluxe.it/trucks) | [Barche](https://www.davincideluxe.it/boats) | [Shop](https://www.davincideluxe.it/shop) |
-| 🇪🇺 **European Engineering (`.eu`)** | **[www.aesoftech.eu](https://www.aesoftech.eu)** | [Cars](https://www.aesoftech.eu/) | [Trucks](https://www.aesoftech.eu/trucks) | [Boats](https://www.aesoftech.eu/boats) | [Shop](https://www.aesoftech.eu/shop) |
-
-### 🔗 Tools, Catalogs & Developer Links
-
-- 🚗 **Check Your ECU File Free:** **[davincideluxe.fr/#check-file](https://www.davincideluxe.fr/#check-file)**
-- ☁️ **Online Cloud Tuning (No Subscription — Tokens Never Expire):** **[davincideluxe.fr/online-ecu-tuning](https://www.davincideluxe.fr/online-ecu-tuning)**
-- 🚤 **DaVinci Deluxe Cloud Edition Boats (Marine ECU Tuning):** **[davincideluxe.fr/boats](https://www.davincideluxe.fr/boats)**
-- 🚛 **DaVinci Deluxe Cloud Edition Trucks (24V Heavy-Duty & Agri):** **[davincideluxe.fr/trucks](https://www.davincideluxe.fr/trucks)**
-- 🧮 **Checksum Correction Tool:** **[davincideluxe.fr/checksum-tool](https://www.davincideluxe.fr/checksum-tool)** · **DTC Code Dictionary:** **[davincideluxe.fr/dtc](https://www.davincideluxe.fr/dtc)** · **ECU Identifier:** **[davincideluxe.fr/ecu-identifier](https://www.davincideluxe.fr/ecu-identifier)**
-- 🔧 **WinOLS Advanced Custom Tuning:** **[davincideluxe.fr/advanced-tuning-winols](https://www.davincideluxe.fr/advanced-tuning-winols)** · **Official Verification:** **[davincideluxe.fr/official](https://www.davincideluxe.fr/official)**
-- 📘 **GitHub Pages Multilingual Hub:** **[davincideluxe.github.io](https://davincideluxe.github.io)** ([ES](https://davincideluxe.github.io/es.html) · [FR](https://davincideluxe.github.io/fr.html) · [DE](https://davincideluxe.github.io/de.html) · [IT](https://davincideluxe.github.io/it.html))
+---
+*Maintained by Roland & The DaVinci Deluxe Cloud Edition Team · TechLT*
